@@ -26,12 +26,12 @@ html, body {
 }
 
 .container img{ 
-  position:relative; 
- left: 80%; 
- top: -70px; 
-  height: 400px;
-  width:auto; 
-
+position:relative; 
+left: 80%; 
+top: -70px; 
+height: 400px;
+width:auto;
+opacity: 0.6;  
 }
 
 

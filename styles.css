@@ -55,8 +55,10 @@ body {
   background-color: rgba(194, 219, 214, 0.655); 
   
  }
+ 
 .def { 
-  padding: 40px; 
+  padding: 30px; 
+  text-align: left;
   margin-left: 10% ;
   margin-right:10%; 
   margin-top: 40px; 
@@ -64,10 +66,19 @@ body {
   background-color: rgb(163, 201, 192); 
   font-size: 30px; 
   max-width: 600px;
-  height: auto; 
+  max-height: 200px;  
   color: rgb(45, 60, 60);
 }
 
+.def img { 
+  position: relative; 
+  left: 670px; 
+  bottom: 250px; 
+  padding: 0px; 
+width: 500px; 
+height: Auto; 
+
+}
 
 .idk { 
   margin-top: 10px; 
